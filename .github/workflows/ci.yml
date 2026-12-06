@@ -25,3 +25,6 @@ jobs:
 
       - name: type check
         run: npx astro check
+
+      - name: build
+        run: npm run build
